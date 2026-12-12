@@ -1,0 +1,1 @@
+def Q118_Solution():
